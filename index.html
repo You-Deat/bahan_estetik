@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inpo kata-katamu bolo</title>
+<meta name="description" content="Bahan estetikmu, Bahan kata-kata storymu, Sek penting gak alay">
+<meta name="theme-color" content="#050b14">
+<meta name="author" content="Tamabc">
+<link rel="icon" href="/favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Inter,system-ui}
+body{background:#050b14;color:#e6edf3}
+.container{padding:70px 18px}
+.profile{display:flex;align-items:center;gap:9px;margin-bottom:20px}
+.avatar{
+  width:46px;height:46px;border-radius:50%;
+  background:#1a1f2b;
+  display:flex;align-items:center;justify-content:center
+}
+.avatar svg{
+  width:34px;height:34px;
+  stroke:#fff;stroke-width:2;
+  fill:none;stroke-linecap:round;stroke-linejoin:round
+}
+.profile-info{border-left:3px solid #3b82f6;padding-left:9px}
+.name{font-size:14.5px;font-weight:600}
+.desc{font-size:11.8px;color:#9aa4af;margin-top:1px}
+.quote{
+  font-size:13px;
+  font-weight:600;
+  line-height:1.25;
+  max-width:480px;
+  opacity:0;
+  transform:translateY(12px);
+  transition:.4s
+}
+.quote.show{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="profile">
+  <div class="avatar">
+    <svg viewBox="0 0 24 24">
+      <path d="M20 7c-3-2-7-2-10 1-2 2-3 4-5 5 3 1 6 1 9-1 2-1 4-3 6-5z"/>
+      <path d="M7 14c1 2 3 3 5 3"/>
+    </svg>
+  </div>
+  <div class="profile-info">
+    <div class="name">Tamabc</div>
+    <div class="desc">"Messy, but I've managed to hold<br>on this far."</div>
+  </div>
+</div>
+
+<div id="q" class="quote">
+"Gak ndue kata-kata<br>
+nek koe ndue kirimi aku kene genah
+tak gawe story"
+</div>
+
+</div>
+<script>
+onload=()=>q.classList.add("show")
+</script>
+</body>
+</html>
